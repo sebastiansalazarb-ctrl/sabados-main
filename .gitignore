@@ -1,0 +1,40 @@
+# Dependency directories
+**/node_modules/
+node_modules/
+jspm_packages/
+web_modules/
+
+# Build outputs
+**/dist/
+**/tmp/
+**/out/
+**/build/
+.next/
+.nuxt/
+.cache/
+
+# Environment variables / credentials
+.env
+.env.*
+.git-credentials
+.netrc
+
+# Editor config
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Agent files
+.gemini/
+*mingit*
+mingit/
+mingit.zip
